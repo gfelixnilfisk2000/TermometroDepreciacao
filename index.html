@@ -1,0 +1,1618 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Termômetro de Máquinas Alugadas</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAGsklEQVR4nL2XW2wU1x3Gv3Nmdmdnb/Ulxi7YJBBSBcilFQ0RKa48rWgdbCdBEEChCRZSgapK4aH0koYsrlWpfaiqNlXSKAqYhkuyaSGJsTF2lF0ViyQ1pVIChMq1Hd/wLrbx3mZ2dy7n3wfqxAFEbQf6Pc0Zjc75zf985zvnAFMUIuJhImmyHSaSiIjj/6FQ6LOB9kX6POFTA+pk+5ZDEBEDgIPR5F1vfmQeerPb6X+7jwZbLuSPHPpb+r4rgBH5lgweIuJExML/yC46etaKtyWImvuI2vqJ3jWJ2vrM1OGudNUtg5ic89c+yL5xfIKoPdyXG/jWy+Lyt5tE175/WcdNoo5Byjy9q0kDA0IRuqkQDLgy596iih6XT/ryovo/oKRvnCnBIIJwoftnNeLlwdO8a+9RQ8+bdWeGj74bCkXkhgbNvhkAMgDcgTsQh8NIALl8FmlYMCUHEpPQ/usX+AmjRxSVFHu3PbOred7XjtTWLmCRSIRkTWNfGIKHiSRNYznKml1KIVhsW62tW3k4GQN9Tgb75BGUcDd/unqtuHfNMq/XbTUf6JzQNI3ZN8MT7L9LjA7/3VyiKNIpKpWC7rc/FPOf+zP3qz7802thruTFQ/IcnPnBSjG2ZQlXU9Av9ibqNj5QGIkIkjU2+0pwxpjYA7AnHlTOZdJmDYtb6fwj9/GBXz4lMlkdKwwFixwFY1Ya9/yugy841CeGPhnyvbar8dj9Rd/RNPbFKsEmH0IRkhs0Zu8/aaz0B+RWUeoKKM0fifLd+7lX9UL1+lDEFAwqDnbggoiNjPCqdY8YNT/ZWltdMXtPfJpwDRqzIxGSN1d6OzNpezWPW+l83b18qHGzyOUM5AwdGVjYY36M3ok4r1q+Qqz9zVavoqD58HvZqtl6gl39YvJPPleJY2dFxe4mXuDxo8OnYww2dqp3o2f7N8VI/WIujzm6yyfVVgZYNEIz88Q1Ga9drxK19/DBxnqRzOl4WPdjO8qRy+r4ym/bednej4WrWPK99atXW+4vXf2pJ4iITUb8jCpww0q0nBXlu5u46lbh9fvhhwtfUv14dmFGtJ6K8vKK+caaZ35c8/26BdGr+4pGIRoamJg2wDUQfum4KHP73S3nxO27m7ji9qDUX4ADLIY/6t0o8wVF/QsN/M6lC/SL/848ao/nu8pViWtaYWKyv3CYpPXrmTNtgKkQr3YalV6f1CpK3X738XOi4tkmXuL2o82vo5mNIiSXoXDHBtH95Fe5M2A5uimNSzJnkuMMMst6Jz2Rf2lTZUHv1RD/E+BzEFGj0lsgt4g5roDSdl5U/KKJFykKvAEZhcwCy6dxfsfj1LN+JfNcsgAGOHNccAUAZ9hOJUftnRuXq/umQkwL4NrpuOIJd9t5cedzr/BCD4Pqk+CHCY4cRucXUEE8BQYgU3obfbK2WsTXrJB9NhDv0+s3fN2/fxJi2gDXg3BKXQFv+3mxtOFPvMAFKD4Hjj0MX0YCYx4gbwJuGZhIo3fL46KncTPsmJU3Yvbidd9QB0IENqOj1tQlmkzmaqS4ldZXLeEX9myjnAfI5YcAxwUoAcDnAX6+CfTXRtDen2JhR5SXvN4pAgtdquQVPwIYVQF8xmc9TWP2S6dPu7ZUBU8aul0jj9t6QltKg3eplE1lwJkKls0D1cuBB+4GuzQBlJeA6qtx+5F27uRAss/9XQKxKsCZ1Sayddky+yIRV94490FOXZzxjNs+6u8hy+WGcCxAcQGmBbS8BzgOGOOA48CbTDMpZjIecJcdaB0PPMluS816F2tgTBw81u/jHDKBwQbBgoM8bKiQIJ3pBgp8gO0AsgRksqCcCWIMmBJHszpuM8YIROyJmvkJypsjrFii7Lxyyps6DObAgAUanQDiE0DKAF1OA/0xGHNLyZ7jIpG2Yt9bXZwmopmZcKoiUUiMMSLbOeFWwJKPbhCGnYXu5JCSbKRhwkplIJI6kMgA2Rx611ULSQUzM+YJBkZRQJo1QDQKARAjxp83hi3D0R7i8S0/FHoyjkxqFAkzhQkrhXTyEvTLMXxYv1aM1i3nqW4rm0pbzwMMUUDMKAeu1mSYHDxlPBUsUfcbEuCKnLSL3voL9w9fZG5IEHPLafSxx4Reu1L2C2B8IFu/4UHv7ILoRhAHOrP1noD0e6XMFcznAIzbYACoWIYaBOyYncomxM6NK5TZRfF0IF7pSCwMFijbweVVjlueBwKTbGeIOfl38gn+4qZV6jWb0U1TOPzZrRoAWt8fC7a+T8EbfXPTFQoRj1zn6haJkDz19j1V/wH5c6i6FGMMcQAAAABJRU5ErkJggg==">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+
+<style>
+  :root {
+    --bg: #000205;
+    --surface: #161920;
+    --card: #1c2028;
+    --border: #2a2f3d;
+    --text: #e8eaf0;
+    --muted: #6b7280;
+    --green: hwb(133 9% 18%);
+    --green-glow: rgba(34,197,94,0.15);
+    --yellow: #f59e0b;
+    --yellow-glow: rgba(245,158,11,0.15);
+    --orange: #f97316;
+    --orange-glow: rgba(249,115,22,0.15);
+    --red: #ef4444;
+    --red-glow: rgba(239,68,68,0.18);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+  }
+  header {
+    padding: 28px 36px 20px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .logo-block h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: #fff;
+  }
+  .logo-block p { font-size: 0.78rem; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; margin-top: 2px; }
+  .summary-pills { display: flex; gap: 10px; flex-wrap: wrap; }
+  .pill {
+    display: flex; align-items: center; gap: 8px;
+    padding: 7px 14px; border-radius: 999px;
+    font-size: 0.82rem; font-weight: 500; cursor: pointer;
+    border: 1px solid transparent; transition: all 0.2s; background: none; font-family: 'DM Sans', sans-serif;
+  }
+  .pill.active, .pill:hover { filter: brightness(1.15); }
+  .pill .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .pill-green  { background: var(--green-glow);  border-color: var(--green);  color: var(--green); }
+  .pill-yellow { background: var(--yellow-glow); border-color: var(--yellow); color: var(--yellow); }
+  .pill-orange { background: var(--orange-glow); border-color: var(--orange); color: var(--orange); }
+  .pill-red    { background: var(--red-glow);    border-color: var(--red);    color: var(--red); }
+  .pill-all    { background: rgba(255,255,255,0.05); border-color: var(--border); color: var(--text); }
+
+  .header-actions {
+    display: flex; gap: 8px; align-items: center;
+  }
+
+  .btn-header {
+    background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 8px 14px;
+    border-radius: 8px; cursor: pointer; font-size: 0.85rem; font-weight: 500; transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .btn-header:hover { background: var(--surface); }
+  .btn-header.primary { background: #4a6cf7; color: white; border-color: #4a6cf7; }
+  .btn-header.primary:hover { background: #3d57d4; }
+
+  .status-msg {
+    font-size: 0.82rem; color: var(--muted); margin-left: 8px; white-space: nowrap;
+  }
+  .status-msg.loading { color: var(--yellow); }
+  .status-msg.success { color: var(--green); }
+  .status-msg.error { color: var(--red); }
+
+  /* TABS */
+  .tabs-bar {
+    display: flex; gap: 0; border-bottom: 1px solid var(--border);
+    padding: 0 36px; background: var(--bg);
+  }
+  .tab-btn {
+    background: none; border: none; color: var(--muted); font-family: 'DM Sans', sans-serif;
+    font-size: 0.88rem; font-weight: 500; padding: 12px 20px; cursor: pointer;
+    border-bottom: 2px solid transparent; transition: all 0.2s; margin-bottom: -1px;
+  }
+  .tab-btn:hover { color: var(--text); }
+  .tab-btn.active { color: #4a6cf7; border-bottom-color: #4a6cf7; }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  .controls {
+    padding: 16px 36px;
+    display: flex; gap: 14px; align-items: center; flex-wrap: wrap;
+    border-bottom: 1px solid var(--border);
+  }
+  .search-box {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 14px; color: var(--text);
+    font-family: 'DM Sans', sans-serif; font-size: 0.85rem;
+    width: 240px; outline: none; transition: border-color 0.2s;
+  }
+  .search-box:focus { border-color: #4a6cf7; }
+  .search-box::placeholder { color: var(--muted); }
+  select.filter-sel {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; color: var(--text);
+    font-family: 'DM Sans', sans-serif; font-size: 0.85rem; outline: none; cursor: pointer;
+  }
+  .sort-label { color: var(--muted); font-size: 0.82rem; }
+  .grid {
+    padding: 24px 36px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+  }
+  .machine-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+    cursor: pointer;
+    transition: transform 0.18s, box-shadow 0.18s;
+    position: relative;
+    overflow: hidden;
+  }
+  .machine-card:hover { transform: translateY(-3px); }
+  .machine-card.saudavel      { border-left: 4px solid var(--green);  }
+  .machine-card.atencao       { border-left: 4px solid var(--yellow); }
+  .machine-card.alto-custo    { border-left: 4px solid var(--orange); }
+  .machine-card.critico       { border-left: 4px solid var(--red);    }
+  .machine-card:hover.saudavel   { box-shadow: 0 8px 24px var(--green-glow); }
+  .machine-card:hover.atencao    { box-shadow: 0 8px 24px var(--yellow-glow); }
+  .machine-card:hover.alto-custo { box-shadow: 0 8px 24px var(--orange-glow); }
+  .machine-card:hover.critico    { box-shadow: 0 8px 24px var(--red-glow); }
+  .card-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 14px; }
+  .ativo-id { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 1px; color: #fff; line-height: 1; }
+  .ativo-ano { font-size: 0.75rem; color: var(--muted); margin-top: 3px; }
+  .status-badge {
+    font-size: 0.68rem; font-weight: 600; padding: 4px 9px;
+    border-radius: 999px; text-transform: uppercase; letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+  .badge-green  { background: var(--green-glow);  color: var(--green); }
+  .badge-yellow { background: var(--yellow-glow); color: var(--yellow); }
+  .badge-orange { background: var(--orange-glow); color: var(--orange); }
+  .badge-red    { background: var(--red-glow);    color: var(--red); }
+
+  /* TERMÔMETRO */
+  .thermo-wrap { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+  .thermo-svg { flex-shrink: 0; }
+  .thermo-info { flex: 1; }
+  .thermo-pct { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; line-height: 1; }
+  .thermo-label { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+  .thermo-bar-track {
+    width: 100%; height: 7px; background: var(--border); border-radius: 4px; overflow: hidden; margin-top: 8px;
+  }
+  .thermo-bar-fill {
+    height: 100%; border-radius: 4px; transition: width 0.5s ease;
+  }
+
+  .meta-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  .meta-chip {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 6px; padding: 3px 8px; font-size: 0.73rem; color: var(--muted);
+  }
+  .meta-chip span { color: var(--text); }
+
+  /* Card SubAq chip destacado */
+  .subaq-chip {
+    background: rgba(74,108,247,0.12); border: 1px solid rgba(74,108,247,0.35);
+    border-radius: 6px; padding: 4px 9px; font-size: 0.73rem; color: #7c9dfa;
+    display: flex; align-items: center; gap: 4px; margin-top: 8px;
+    font-weight: 500;
+  }
+  .subaq-chip .label { color: #5e7bcc; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.4px; }
+  .subaq-chip .val { color: #a0b8ff; }
+
+  /* MODAL */
+  .modal-overlay {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(4px); z-index: 100; align-items: center; justify-content: center; padding: 20px;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+    padding: 30px; width: 100%; max-width: 520px; position: relative;
+    animation: modalIn 0.22s ease;
+  }
+  @keyframes modalIn { from { opacity:0; transform: scale(0.95) translateY(10px); } to { opacity:1; transform: none; } }
+  .modal-close {
+    position: absolute; top: 18px; right: 20px; background: none; border: none;
+    color: var(--muted); cursor: pointer; font-size: 1.2rem; line-height: 1;
+  }
+  .modal-close:hover { color: var(--text); }
+  .modal-ativo { font-family: 'Bebas Neue', sans-serif; font-size: 2.2rem; color: #fff; letter-spacing: 1px; }
+  .modal-modelo { font-size: 0.8rem; color: var(--muted); margin: 4px 0 20px; line-height: 1.4; word-break: break-word; }
+  .modal-thermo-big { text-align: center; margin: 18px 0; }
+  .modal-pct-big { font-family: 'Bebas Neue', sans-serif; font-size: 4rem; line-height: 1; }
+  .modal-pct-label { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+  .modal-bar-track { width: 100%; height: 12px; background: var(--border); border-radius: 6px; overflow: hidden; margin: 12px 0; }
+  .modal-bar-fill { height: 100%; border-radius: 6px; transition: width 0.6s ease; }
+  .modal-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+  .modal-field { background: var(--surface); border-radius: 10px; padding: 12px 14px; }
+  .modal-field .label { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .modal-field .value { font-size: 0.9rem; font-weight: 500; word-break: break-word; }
+  .modal-field.full { grid-column: 1 / -1; }
+  .modal-field.highlight { border: 1px solid rgba(74,108,247,0.3); background: rgba(74,108,247,0.08); }
+  .modal-field.highlight .label { color: #5e7bcc; }
+  .modal-field.highlight .value { color: #a0b8ff; }
+
+  .empty-state { text-align: center; padding: 80px 20px; color: var(--muted); grid-column: 1/-1; }
+  .empty-state svg { opacity: 0.3; margin-bottom: 16px; }
+  .count-label { color: var(--muted); font-size: 0.82rem; }
+  .count-label strong { color: var(--text); }
+
+  /* MAP TAB */
+  #map-container {
+    display: flex; flex-direction: column; height: calc(100vh - 180px);
+    position: relative;
+  }
+  .map-controls {
+    padding: 14px 36px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+    border-bottom: 1px solid var(--border); background: var(--bg);
+  }
+  .map-legend {
+    display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+  }
+  .legend-item {
+    display: flex; align-items: center; gap: 6px; font-size: 0.78rem; color: var(--muted);
+  }
+  .legend-dot {
+    width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0;
+  }
+
+  /* ── MODE TOGGLE ─────────────────────────────────── */
+  .map-view-toggle {
+    display: flex; background: var(--surface);
+    border: 1px solid var(--border); border-radius: 10px; padding: 3px; gap: 2px;
+  }
+  .mode-btn {
+    background: none; border: none; color: var(--muted); cursor: pointer;
+    font-family: 'DM Sans', sans-serif; font-size: 0.8rem; font-weight: 500;
+    padding: 5px 13px; border-radius: 8px; transition: all 0.18s; white-space: nowrap;
+  }
+  .mode-btn:hover { color: var(--text); background: rgba(255,255,255,0.05); }
+  .mode-btn.active { background: #4a6cf7; color: #fff; box-shadow: 0 2px 8px rgba(74,108,247,0.4); }
+  .mode-btn.active[data-mode="heat"] {
+    background: linear-gradient(90deg,#ef4444,#f97316,#f59e0b);
+    box-shadow: 0 2px 10px rgba(239,68,68,0.4);
+  }
+  .mode-btn.active[data-mode="hybrid"] {
+    background: linear-gradient(90deg,#ef4444 0%,#f97316 40%,#4a6cf7 100%);
+    box-shadow: 0 2px 10px rgba(74,108,247,0.3);
+  }
+  .mode-btn.active[data-mode="foco"] {
+    background: linear-gradient(90deg,#ff0000,#ff4444);
+    box-shadow: 0 2px 10px rgba(255,0,0,0.5);
+    animation: focoPulse 1.8s ease-in-out infinite;
+  }
+  @keyframes focoPulse {
+    0%, 100% { box-shadow: 0 2px 10px rgba(255,0,0,0.5); }
+    50%       { box-shadow: 0 2px 18px rgba(255,0,0,0.9); }
+  }
+
+  /* ── HEAT PANEL (legenda + slider) ──────────────── */
+  .heat-panel {
+    display: none; align-items: center; gap: 14px; flex-wrap: wrap;
+    background: rgba(0,0,0,0.45); backdrop-filter: blur(10px);
+    border: 1px solid var(--border); border-radius: 10px;
+    padding: 7px 14px; margin-left: auto;
+  }
+  .heat-panel.visible { display: flex; }
+
+  /* gradiente da legenda */
+  .heat-grad-wrap { display: flex; align-items: center; gap: 7px; }
+  .heat-grad-label { font-size: 0.72rem; color: var(--muted); }
+  .heat-grad-bar {
+    width: 110px; height: 9px; border-radius: 5px;
+    background: linear-gradient(to right, #00ff88, #aaff00, #ffff00, #ff8800, #ff0000);
+    border: 1px solid rgba(255,255,255,0.08); flex-shrink: 0;
+  }
+
+  /* contador críticas */
+  .heat-critical-badge {
+    font-size: 0.75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px;
+    background: rgba(239,68,68,0.15); border: 1px solid rgba(239,68,68,0.4);
+    color: #ef4444; white-space: nowrap;
+  }
+
+  /* slider de intensidade */
+  .heat-slider-wrap { display: flex; align-items: center; gap: 7px; font-size: 0.75rem; color: var(--muted); }
+  .heat-slider {
+    -webkit-appearance: none; appearance: none;
+    width: 90px; height: 4px; border-radius: 2px; outline: none; cursor: pointer;
+    background: linear-gradient(to right, #4a6cf7 var(--val, 50%), var(--border) var(--val, 50%));
+  }
+  .heat-slider::-webkit-slider-thumb {
+    -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%;
+    background: #fff; border: 2px solid #4a6cf7; cursor: pointer;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.4);
+  }
+  #map {
+    flex: 1; background: #0d111a;
+  }
+  /* Dark tile override */
+  .leaflet-tile { filter: brightness(0.7) saturate(0.6) hue-rotate(190deg); }
+  .leaflet-container { background: #0d111a; }
+
+  /* Custom marker popup */
+  .leaflet-popup-content-wrapper {
+    background: var(--card) !important; border: 1px solid var(--border) !important;
+    border-radius: 12px !important; color: var(--text) !important; box-shadow: 0 8px 32px rgba(0,0,0,0.6) !important;
+  }
+  .leaflet-popup-tip { background: var(--card) !important; }
+  .popup-ativo { font-family: 'Bebas Neue', sans-serif; font-size: 1.3rem; letter-spacing: 1px; }
+  .popup-row { font-size: 0.78rem; color: var(--muted); margin-top: 3px; }
+  .popup-row span { color: var(--text); }
+  .popup-badge { display: inline-block; font-size: 0.65rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; text-transform: uppercase; margin-top: 6px; }
+
+  .map-estado-info {
+    padding: 10px 36px; background: var(--surface); border-bottom: 1px solid var(--border);
+    font-size: 0.82rem; color: var(--muted); display: flex; gap: 24px; flex-wrap: wrap;
+  }
+  .map-estado-info strong { color: var(--text); }
+
+  /* ── REGIÃO MODE ── */
+  .mode-btn.active[data-mode="regioes"] {
+    background: linear-gradient(90deg,#22c55e,#f59e0b,#f97316,#ef4444);
+    box-shadow: 0 2px 12px rgba(239,68,68,0.35);
+  }
+
+  /* Legenda de regiões (canto do mapa) */
+  .region-legend {
+    display: none; position: absolute; bottom: 32px; left: 12px; z-index: 999;
+    background: rgba(13,17,26,0.92); backdrop-filter: blur(10px);
+    border: 1px solid var(--border); border-radius: 12px;
+    padding: 12px 16px; min-width: 160px;
+    font-family: 'DM Sans', sans-serif; font-size: 0.78rem;
+  }
+  .region-legend.visible { display: block; }
+  .region-legend-title { font-weight: 600; color: var(--text); margin-bottom: 10px; font-size: 0.8rem; letter-spacing: 0.5px; text-transform: uppercase; }
+  .region-legend-item { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; color: var(--muted); }
+  .region-legend-dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.25); flex-shrink: 0; }
+
+  /* Painel de drill-down (lista de máquinas do estado clicado) */
+  .region-drilldown {
+    display: none; position: absolute; top: 10px; right: 12px; z-index: 999;
+    background: rgba(13,17,26,0.95); backdrop-filter: blur(14px);
+    border: 1px solid var(--border); border-radius: 14px;
+    padding: 0; width: 300px; max-height: 420px;
+    font-family: 'DM Sans', sans-serif; overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.7);
+  }
+  .region-drilldown.visible { display: flex; flex-direction: column; }
+  .dd-header {
+    padding: 14px 16px 10px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; flex-shrink: 0;
+  }
+  .dd-title { font-weight: 600; font-size: 0.95rem; color: var(--text); }
+  .dd-subtitle { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+  .dd-close { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 1rem; padding: 2px 6px; border-radius: 6px; }
+  .dd-close:hover { color: var(--text); background: rgba(255,255,255,0.08); }
+  .dd-stats {
+    padding: 10px 16px; border-bottom: 1px solid var(--border); flex-shrink: 0;
+    display: flex; gap: 8px; flex-wrap: wrap;
+  }
+  .dd-stat-chip {
+    padding: 3px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 600;
+    border: 1px solid transparent;
+  }
+  .dd-list { overflow-y: auto; flex: 1; padding: 8px 0; }
+  .dd-machine-row {
+    display: flex; align-items: center; gap: 10px; padding: 7px 16px;
+    cursor: pointer; transition: background 0.15s;
+  }
+  .dd-machine-row:hover { background: rgba(255,255,255,0.05); }
+  .dd-machine-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .dd-machine-id { font-size: 0.82rem; font-weight: 600; color: var(--text); flex: 1; }
+  .dd-machine-pct { font-size: 0.75rem; color: var(--muted); }
+  .dd-machine-badge { font-size: 0.65rem; padding: 2px 7px; border-radius: 999px; font-weight: 600; }
+  .dd-score-row { padding: 10px 16px; border-top: 1px solid var(--border); font-size: 0.75rem; color: var(--muted); flex-shrink: 0; }
+  .dd-score-row strong { color: var(--text); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-block">
+    <h1>🌡 Termômetro de Máquinas Alugadas</h1>
+    <p>Mapa Radar <span id="total-count">de </span> Ativos</p>
+  </div>
+  <div class="summary-pills">
+    <button class="pill pill-all active" onclick="setFilter('all', this)">
+      <span class="dot" style="background:#fff; opacity:0.5;"></span> Todos
+      <span id="cnt-all">0</span>
+    </button>
+    <button class="pill pill-green" onclick="setFilter('saudavel', this)">
+      <span class="dot" style="background:var(--green);"></span> Saudável
+      <span id="cnt-saudavel">0</span>
+    </button>
+    <button class="pill pill-yellow" onclick="setFilter('atencao', this)">
+      <span class="dot" style="background:var(--yellow);"></span> Atenção
+      <span id="cnt-atencao">0</span>
+    </button>
+    <button class="pill pill-orange" onclick="setFilter('alto-custo', this)">
+      <span class="dot" style="background:var(--orange);"></span> Alto Custo
+      <span id="cnt-alto-custo">0</span>
+    </button>
+    <button class="pill pill-red" onclick="setFilter('critico', this)">
+      <span class="dot" style="background:var(--red);"></span> Crítico
+      <span id="cnt-critico">0</span>
+    </button>
+  </div>
+  <div class="header-actions">
+    <input type="file" id="excelInput" accept=".xlsx,.xls" style="display:none;">
+    <button class="btn-header primary" onclick="document.getElementById('excelInput').click()">
+      📁 Carregar Excel
+    </button>
+    <button class="btn-header" onclick="location.reload()">
+      🔄 Atualizar
+    </button>
+    <span id="status-msg" class="status-msg">Aguardando arquivo...</span>
+  </div>
+</header>
+
+<!-- TABS -->
+<div class="tabs-bar">
+  <button class="tab-btn active" onclick="switchTab('cards', this)"> Cards</button>
+  <button class="tab-btn" onclick="switchTab('mapa', this)"> Mapa</button>
+</div>
+
+<!-- TAB CARDS -->
+<div id="tab-cards" class="tab-content active">
+  <div class="controls">
+    <input type="text" id="search" class="search-box" placeholder="🔍 Buscar ativo, modelo, unidade...">
+    <select id="estado-filter" class="filter-sel">
+      <option value="">Filtrar por Estado</option>
+    </select>
+    <select id="sort" class="filter-sel">
+      <option value="pct-desc">Maior % gasto</option>
+      <option value="pct-asc">Menor % gasto</option>
+      <option value="ativo">Ativo (A-Z)</option>
+      <option value="ano">Ano</option>
+    </select>
+    <span class="count-label" id="showing-label">Exibindo <strong>0</strong> de <strong>0</strong> máquinas</span>
+  </div>
+  <div class="grid" id="grid"></div>
+</div>
+
+<!-- TAB MAPA -->
+<div id="tab-mapa" class="tab-content">
+  <div id="map-container">
+    <div class="map-controls">
+      <input type="text" id="map-search" class="search-box" placeholder="🔍 Buscar estado, cidade...">
+      <select id="map-status-filter" class="filter-sel" onchange="applyMapFilters()">
+        <option value="">Todos os status</option>
+        <option value="saudavel">Saudável</option>
+        <option value="atencao">Atenção</option>
+        <option value="alto-custo">Alto Custo</option>
+        <option value="critico">Crítico</option>
+      </select>
+      <select id="map-estado-filter" class="filter-sel" onchange="applyMapFilters()">
+        <option value="">Todos os estados</option>
+      </select>
+
+      <!-- ── 3-MODE TOGGLE ── -->
+      <div class="map-view-toggle">
+        <button class="mode-btn active" data-mode="pins"    onclick="toggleMapMode('pins')">📍 Pins</button>
+        <button class="mode-btn"        data-mode="regioes" onclick="toggleMapMode('regioes')">🗺 Regiões</button>
+      </div>
+
+      <!-- ── HEAT PANEL (legenda + slider + contador) ── -->
+      <div class="heat-panel" id="heat-panel">
+        <div class="heat-grad-wrap">
+          <span class="heat-grad-label">Baixo</span>
+          <div class="heat-grad-bar"></div>
+          <span class="heat-grad-label">Alto</span>
+        </div>
+        <span class="heat-critical-badge" id="heat-critical-count">🔴 0 regiões críticas</span>
+        <div class="heat-slider-wrap">
+          <span>⚡ Intensidade</span>
+          <input type="range" class="heat-slider" id="heat-intensity-slider"
+            min="20" max="80" value="45"
+            oninput="onIntensityChange(this)">
+        </div>
+      </div>
+
+      <!-- ── PINS LEGEND ── -->
+      <div class="map-legend" id="pins-legend" style="margin-left:auto;">
+        <div class="legend-item"><div class="legend-dot" style="background:#22c55e;"></div> Saudável</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#f59e0b;"></div> Atenção</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#f97316;"></div> Alto Custo</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#ef4444;"></div> Crítico</div>
+      </div>
+    </div>
+    <div id="map"></div>
+
+    <!-- ── LEGENDA DE REGIÕES (flutuante no canto esquerdo) ── -->
+    <div class="region-legend" id="region-legend">
+      <div class="region-legend-title">🗺 Nível da Região</div>
+      <div class="region-legend-item"><div class="region-legend-dot" style="background:#ef4444;"></div> Crítico (score ≥51)</div>
+      <div class="region-legend-item"><div class="region-legend-dot" style="background:#f97316;"></div> Alto Risco (26–50)</div>
+      <div class="region-legend-item"><div class="region-legend-dot" style="background:#f59e0b;"></div> Atenção (11–25)</div>
+      <div class="region-legend-item"><div class="region-legend-dot" style="background:#22c55e;"></div> Saudável (0–10)</div>
+      <div style="border-top:1px solid var(--border);margin-top:8px;padding-top:8px;color:var(--muted);font-size:0.7rem;">Tamanho ∝ qtd. máquinas<br>Clique para detalhar</div>
+    </div>
+
+    <!-- ── DRILL-DOWN: máquinas do estado ── -->
+    <div class="region-drilldown" id="region-drilldown">
+      <div class="dd-header">
+        <div>
+          <div class="dd-title" id="dd-title">Estado</div>
+          <div class="dd-subtitle" id="dd-subtitle">—</div>
+        </div>
+        <button class="dd-close" onclick="closeDrilldown()">✕</button>
+      </div>
+      <div class="dd-stats" id="dd-stats"></div>
+      <div class="dd-list" id="dd-list"></div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModalBtn()">✕</button>
+    <div class="modal-ativo" id="m-ativo">Ativo 000</div>
+    <div class="modal-modelo" id="m-modelo">Modelo aqui</div>
+    <div class="modal-thermo-big">
+      <div class="modal-pct-big" id="m-pct">0.00%</div>
+      <div class="modal-pct-label">% de gastos / aquisição</div>
+      <div class="modal-bar-track">
+        <div class="modal-bar-fill" id="m-bar" style="width:0%"></div>
+      </div>
+      <span class="status-badge" id="m-badge">Status</span>
+    </div>
+    <div class="modal-fields">
+      <div class="modal-field">
+        <div class="label">Unidade</div>
+        <div class="value" id="m-unidade">—</div>
+      </div>
+      <div class="modal-field">
+        <div class="label">Estado</div>
+        <div class="value" id="m-estado">—</div>
+      </div>
+      <div class="modal-field">
+        <div class="label">Ano</div>
+        <div class="value" id="m-ano">—</div>
+      </div>
+      <div class="modal-field">
+        <div class="label">Vida Útil</div>
+        <div class="value" id="m-vida">—</div>
+      </div>
+      <div class="modal-field">
+        <div class="label">Chamados/mês</div>
+        <div class="value" id="m-chamados">—</div>
+      </div>
+      <div class="modal-field">
+        <div class="label">Total Aquisição</div>
+        <div class="value" id="m-total-aq" style="font-size: 0.85rem;">—</div>
+      </div>
+      <div class="modal-field highlight">
+        <div class="label"> SubAquisição</div>
+        <div class="value" id="m-total-sub" style="font-size: 0.85rem;">—</div>
+      </div>
+      <div class="modal-field full">
+        <div class="label">Cliente</div>
+        <div class="value" id="m-cliente">—</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+let MACHINES = [];
+let activeFilter = 'all';
+
+// ─── UTILIDADES ──────────────────────────────────────────────────────────────
+
+function setStatus(msg, type = 'normal') {
+  const el = document.getElementById('status-msg');
+  el.textContent = msg;
+  el.className = 'status-msg ' + type;
+}
+
+function classifyStatus(situacao) {
+  if (!situacao) return 'saudavel';
+  const s = String(situacao).toLowerCase();
+  if (s.includes('saudável') || s.includes('saudavel')) return 'saudavel';
+  if (s.includes('atenção') || s.includes('atencao')) return 'atencao';
+  if (s.includes('alto')) return 'alto-custo';
+  if (s.includes('crítico') || s.includes('critico')) return 'critico';
+  return 'saudavel';
+}
+
+function fmt(n) {
+  if (!n && n !== 0) return '—';
+  return 'R$ ' + Number(n).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+/**
+ * Converte vida útil (número de meses ou anos) para formato "X ano(s) Y mês(es)"
+ * Se o campo vier em anos da planilha, converte para meses internamente.
+ * Aceita valores fracionados (ex: 1.5 anos → 1 ano 6 meses)
+ */
+function formatVidaUtil(valor, unidade) {
+  if (!valor && valor !== 0) return '⚠ Não informado';
+  const totalMeses = unidade === 'meses' ? Math.round(valor) : Math.round(valor * 12);
+  if (totalMeses <= 0) return '<span style="color:var(--red)">⚠ Vida vencida</span>';
+  const anos = Math.floor(totalMeses / 12);
+  const meses = totalMeses % 12;
+  let partes = [];
+  if (anos > 0) partes.push(`${anos}`);
+  if (meses > 0) partes.push(`${meses}`);
+  return partes.length ? partes.join(' / ') : '0';
+}
+
+function formatVidaUtilChip(valor) {
+  if (!valor && valor !== 0) return null;
+  const totalMeses = Math.round(valor * 12);
+  if (totalMeses <= 0) return null;
+  const anos = Math.floor(totalMeses / 12);
+  const meses = totalMeses % 12;
+  let partes = [];
+  if (anos > 0) partes.push(`${anos}`);
+  if (meses > 0) partes.push(`${meses}`);
+  return partes.join(' / ') || '0';
+}
+
+// ─── CARREGAR EXCEL ───────────────────────────────────────────────────────────
+
+document.getElementById('excelInput').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  setStatus('Carregando arquivo...', 'loading');
+
+  const reader = new FileReader();
+  reader.onload = function(event) {
+    try {
+      const data = new Uint8Array(event.target.result);
+      const workbook = XLSX.read(data, { type: 'array' });
+      const sheetName = workbook.SheetNames[0];
+      const worksheet = workbook.Sheets[sheetName];
+      const jsonData = XLSX.utils.sheet_to_json(worksheet);
+
+      MACHINES = jsonData.map(r => ({
+        ativo:    String(r['Ativo'] || '').trim(),
+        modelo:   String(r['Modelo'] || '').trim(),
+        situacao: String(r['Situação'] || '').trim(),
+        pct:      parseFloat(r['% de gastos por máquina'] || 0),
+        estado:   String(r['Cidade/Estado'] || '').trim(),
+        unidade:  String(r['Unidade/Cliente'] || '').trim(),
+        cliente:  String(r['GroupName'] || '').trim(),
+        ano:      parseInt(r['Ano']) || new Date().getFullYear(),
+        vida:     parseFloat(r['Vida útil restante SAP'] || 0), // em anos
+        totalAq:  parseFloat(r['Total Aquisição'] || 0),
+        totalSub: parseFloat(r['Total SubAquisição'] || 0),
+        chamados: parseFloat(r['Média de chamado por mês'] || 0),
+        // Endereço para geocoding — tenta campo Endereço, senão usa unidade + estado
+        endereco: String(r['Endereço'] || r['Endereco'] || '').trim(),
+        lat:      parseFloat(r['Latitude'] || r['lat'] || NaN),
+        lng:      parseFloat(r['Longitude'] || r['lng'] || NaN),
+        cls: null
+      }));
+
+      MACHINES.forEach(m => m.cls = classifyStatus(m.situacao));
+
+      document.getElementById('total-count').textContent = MACHINES.length;
+
+      // Popula filtros de estado
+      const estados = [...new Set(MACHINES.map(m => m.estado).filter(Boolean))].sort();
+      ['estado-filter', 'map-estado-filter'].forEach(id => {
+        const sel = document.getElementById(id);
+        const firstOpt = sel.options[0].outerHTML;
+        sel.innerHTML = firstOpt;
+        estados.forEach(e => {
+          const opt = document.createElement('option');
+          opt.value = e; opt.textContent = e;
+          sel.appendChild(opt);
+        });
+      });
+
+      render();
+      updateCounts();
+      setStatus(`✅ ${MACHINES.length} máquinas carregadas!`, 'success');
+
+      // Se mapa já visível, renderiza
+      if (!document.getElementById('tab-mapa').classList.contains('active') === false) {
+        initMap(); renderMap();
+      }
+
+    } catch (error) {
+      setStatus(`❌ Erro: ${error.message}`, 'error');
+      console.error(error);
+    }
+  };
+  reader.readAsArrayBuffer(file);
+});
+
+// ─── STATUS COLORS ────────────────────────────────────────────────────────────
+
+const STATUS_COLORS = {
+  'saudavel':   { color: 'var(--green)',  hex: '#22c55e', badge: 'badge-green',  label: 'Saudável' },
+  'atencao':    { color: 'var(--yellow)', hex: '#f59e0b', badge: 'badge-yellow', label: 'Atenção' },
+  'alto-custo': { color: 'var(--orange)', hex: '#f97316', badge: 'badge-orange', label: 'Alto Custo' },
+  'critico':    { color: 'var(--red)',    hex: '#ef4444', badge: 'badge-red',    label: 'Crítico' },
+};
+
+function barColor(cls) {
+  return { saudavel: 'var(--green)', atencao: 'var(--yellow)', 'alto-custo': 'var(--orange)', critico: 'var(--red)' }[cls] || 'var(--green)';
+}
+
+// ─── TERMÔMETRO SVG ───────────────────────────────────────────────────────────
+
+function thermoSVG(pct, color) {
+  const MAX_PCT = 2.5;
+  const fillH = Math.min(pct / MAX_PCT, 1);
+  const tubeH = 44;
+  const filledY = 4 + tubeH * (1 - fillH);
+  const filledH = tubeH * fillH;
+  const clipId = 'tube-' + Math.random().toString(36).substr(2, 9);
+  return `<svg class="thermo-svg" width="22" height="64" viewBox="0 0 22 64" xmlns="http://www.w3.org/2000/svg">
+    <defs><clipPath id="${clipId}"><rect x="7" y="4" width="8" height="${tubeH}" rx="4"/></clipPath></defs>
+    <rect x="7" y="4" width="8" height="${tubeH}" rx="4" fill="#2a2f3d"/>
+    <rect x="7" y="${filledY.toFixed(1)}" width="8" height="${(filledH||0.5).toFixed(1)}" rx="2"
+      fill="${color}" clip-path="url(#${clipId})"/>
+    <circle cx="11" cy="55" r="7" fill="#2a2f3d"/>
+    <circle cx="11" cy="55" r="${pct>0?5.5:2}" fill="${color}" opacity="${pct>0?1:0.3}"/>
+    <line x1="16" y1="8"  x2="19" y2="8"  stroke="#3a3f50" stroke-width="1"/>
+    <line x1="16" y1="19" x2="19" y2="19" stroke="#3a3f50" stroke-width="1"/>
+    <line x1="16" y1="30" x2="19" y2="30" stroke="#3a3f50" stroke-width="1"/>
+    <line x1="16" y1="41" x2="19" y2="41" stroke="#3a3f50" stroke-width="1"/>
+    <line x1="16" y1="48" x2="19" y2="48" stroke="#3a3f50" stroke-width="1"/>
+  </svg>`;
+}
+
+// ─── EVENTS ───────────────────────────────────────────────────────────────────
+
+document.getElementById('search').addEventListener('input', render);
+document.getElementById('estado-filter').addEventListener('change', render);
+document.getElementById('sort').addEventListener('change', render);
+document.getElementById('map-search').addEventListener('input', applyMapFilters);
+
+// ─── TABS ─────────────────────────────────────────────────────────────────────
+
+function switchTab(tab, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tab-' + tab).classList.add('active');
+  if (tab === 'mapa') {
+    setTimeout(() => {
+      initMap();
+      renderMap();
+    }, 100);
+  }
+}
+
+// ─── CONTADORES ───────────────────────────────────────────────────────────────
+
+function updateCounts() {
+  ['saudavel','atencao','alto-custo','critico'].forEach(cls => {
+    document.getElementById('cnt-' + cls).textContent = MACHINES.filter(m => m.cls === cls).length;
+  });
+  document.getElementById('cnt-all').textContent = MACHINES.length;
+}
+
+function setFilter(f, el) {
+  activeFilter = f;
+  document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+  el.classList.add('active');
+  render();
+}
+
+// ─── RENDER CARDS ─────────────────────────────────────────────────────────────
+
+function render() {
+  if (MACHINES.length === 0) {
+    document.getElementById('grid').innerHTML = `<div class="empty-state"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><p>Nenhuma máquina carregada.<br><br>Clique em "📁 Carregar Excel" para começar.</p></div>`;
+    return;
+  }
+
+  const q = document.getElementById('search').value.toLowerCase();
+  const sort = document.getElementById('sort').value;
+  const estado = document.getElementById('estado-filter').value;
+
+  let list = MACHINES.filter(m => {
+    if (activeFilter !== 'all' && m.cls !== activeFilter) return false;
+    if (estado && m.estado !== estado) return false;
+    if (q && !m.ativo.toLowerCase().includes(q) && !m.unidade.toLowerCase().includes(q) && !m.estado.toLowerCase().includes(q) && !m.modelo.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  list.sort((a, b) => {
+    if (sort === 'pct-desc') return b.pct - a.pct;
+    if (sort === 'pct-asc') return a.pct - b.pct;
+    if (sort === 'ativo') return a.ativo.localeCompare(b.ativo);
+    if (sort === 'ano') return a.ano - b.ano;
+    return 0;
+  });
+
+  document.getElementById('showing-label').innerHTML = `Exibindo <strong>${list.length}</strong> de <strong>${MACHINES.length}</strong> máquinas`;
+
+  const grid = document.getElementById('grid');
+  if (list.length === 0) {
+    grid.innerHTML = `<div class="empty-state"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><p>Nenhuma máquina encontrada.</p></div>`;
+    return;
+  }
+
+  const MAX_PCT = 2.5;
+  grid.innerHTML = list.map(m => {
+    const barW = Math.min(m.pct / MAX_PCT * 100, 100).toFixed(1);
+    const color = barColor(m.cls);
+    const st = STATUS_COLORS[m.cls];
+    const pctDisplay = (m.pct * 100).toFixed(1) + '%';
+
+    // Vida útil no formato ano/mês
+    const vidaChip = formatVidaUtilChip(m.vida);
+    const vidaHtml = vidaChip
+      ? `<div class="meta-chip">⏱ <span>${vidaChip}</span></div>`
+      : `<div class="meta-chip" style="color:var(--red);border-color:rgba(239,68,68,0.3);">⚠ Vida vencida</div>`;
+
+    // Valor de SubAquisição
+    const subAqHtml = m.totalSub > 0
+      ? `<div class="subaq-chip"><span class="label">SubAq.</span><span class="val">${fmt(m.totalSub)}</span></div>`
+      : '';
+
+    return `<div class="machine-card ${m.cls}" onclick="openModal('${m.ativo}')">
+      <div class="card-header">
+        <div>
+          <div class="ativo-id">Ativo ${m.ativo}</div>
+          <div class="ativo-ano">${m.ano}</div>
+        </div>
+        <span class="status-badge ${st.badge}">${st.label}</span>
+      </div>
+      <div class="thermo-wrap">
+        ${thermoSVG(m.pct, color)}
+        <div class="thermo-info">
+          <div class="thermo-pct" style="color:${color}">${pctDisplay}</div>
+          <div class="thermo-label">gastos / aquisição</div>
+          <div class="thermo-bar-track">
+            <div class="thermo-bar-fill" style="width:${barW}%;background:${color}"></div>
+          </div>
+        </div>
+      </div>
+      ${subAqHtml}
+      <div class="meta-row">
+        ${m.unidade ? `<div class="meta-chip">📍 <span>${m.unidade}</span></div>` : ''}
+        ${m.estado  ? `<div class="meta-chip"><span>${m.estado}</span></div>` : ''}
+        ${vidaHtml}
+      </div>
+    </div>`;
+  }).join('');
+
+  updateCounts();
+}
+
+// ─── MODAL ────────────────────────────────────────────────────────────────────
+
+function openModal(ativo) {
+  const m = MACHINES.find(x => x.ativo === ativo);
+  if (!m) return;
+  const st = STATUS_COLORS[m.cls];
+  const color = barColor(m.cls);
+  const MAX_PCT = 2.5;
+  const barW = Math.min(m.pct / MAX_PCT * 100, 100).toFixed(1);
+
+  document.getElementById('m-ativo').textContent = 'Ativo ' + m.ativo;
+  document.getElementById('m-modelo').textContent = m.modelo;
+  document.getElementById('m-ano').textContent = m.ano;
+
+  const badge = document.getElementById('m-badge');
+  badge.textContent = st.label;
+  badge.className = 'status-badge ' + st.badge;
+
+  document.getElementById('m-pct').textContent = (m.pct * 100).toFixed(2) + '%';
+  document.getElementById('m-pct').style.color = color;
+  document.getElementById('m-bar').style.width = barW + '%';
+  document.getElementById('m-bar').style.background = color;
+
+  document.getElementById('m-unidade').textContent = m.unidade || '—';
+  document.getElementById('m-estado').textContent = m.estado || '—';
+
+  // Vida útil no formato ano/mês
+  document.getElementById('m-vida').innerHTML = formatVidaUtil(m.vida, 'anos');
+
+  document.getElementById('m-chamados').textContent = m.chamados > 0 ? m.chamados + '/mês' : '—';
+  document.getElementById('m-total-aq').textContent = fmt(m.totalAq);
+  document.getElementById('m-total-sub').textContent = fmt(m.totalSub);
+  document.getElementById('m-cliente').textContent = m.cliente || '—';
+
+  document.getElementById('modal-overlay').classList.add('open');
+}
+
+function closeModal(e) { if (e.target.id === 'modal-overlay') closeModalBtn(); }
+function closeModalBtn() { document.getElementById('modal-overlay').classList.remove('open'); }
+
+// ─── MAPA — ESTADO ────────────────────────────────────────────────────────────
+
+let mapInstance    = null;
+let mapMarkers     = [];       // pins regulares
+let criticalMarkers = [];      // pins híbridos (modo hybrid)
+let heatLayer      = null;
+let mapInitialized = false;
+let currentMapMode = 'pins';   // 'pins' | 'heat' | 'hybrid'
+let heatRadius     = 35;       // controlado pelo slider
+
+// ─── ESTADO_COORDS ────────────────────────────────────────────────────────────
+
+const ESTADO_COORDS = {
+  'AC': [-9.0238, -70.812], 'AL': [-9.5713, -36.782], 'AP': [1.4102, -51.77],
+  'AM': [-3.4168, -65.856], 'BA': [-12.5797, -41.7007], 'CE': [-5.4984, -39.3206],
+  'DF': [-15.7801, -47.9292], 'ES': [-19.1834, -40.3089], 'GO': [-15.827, -49.8362],
+  'MA': [-5.42, -45.44], 'MT': [-12.6819, -56.9211], 'MS': [-20.7722, -54.7852],
+  'MG': [-18.5122, -44.555], 'PA': [-3.4168, -52.0], 'PB': [-7.24, -36.782],
+  'PR': [-24.89, -51.55], 'PE': [-8.38, -37.86], 'PI': [-7.718, -42.729],
+  'RJ': [-22.9068, -43.1729], 'RN': [-5.81, -36.59], 'RS': [-30.034, -51.2],
+  'RO': [-11.5057, -63.58], 'RR': [2.7376, -62.0751], 'SC': [-27.45, -50.95],
+  'SP': [-23.5505, -46.6333], 'SE': [-10.9472, -37.0731], 'TO': [-10.25, -48.25]
+};
+
+function getEstadoSigla(estadoStr) {
+  if (!estadoStr) return null;
+  const match = estadoStr.match(/\b([A-Z]{2})\b/);
+  return match ? match[1] : null;
+}
+
+function getMachineCoords(m) {
+  if (!isNaN(m.lat) && !isNaN(m.lng) && m.lat !== 0) return [m.lat, m.lng];
+  const sigla = getEstadoSigla(m.estado);
+  if (sigla && ESTADO_COORDS[sigla]) {
+    const seed = m.ativo.split('').reduce((a, c) => a + c.charCodeAt(0), 0);
+    // Jitter ampliado: ±0.8° lat, ±1.0° lng → evita sobreposição em estados grandes
+    const jLat = ((seed * 13) % 100 - 50) / 100 * 0.8;
+    const jLng = ((seed * 17) % 100 - 50) / 100 * 1.0;
+    return [ESTADO_COORDS[sigla][0] + jLat, ESTADO_COORDS[sigla][1] + jLng];
+  }
+  return null;
+}
+
+// ─── HEAT WEIGHT ──────────────────────────────────────────────────────────────
+
+/**
+ * calculateHeatWeight(machine, densityBonus)
+ *
+ * Peso EXPONENCIAL para fazer críticos dominarem o mapa:
+ *   peso_base: critico=1.0 | alto-custo=0.7 | atencao=0.4
+ *   peso_exp = Math.pow(peso_base, 2)  → amplifica diferença entre níveis
+ *   densityBonus: bônus proporcional ao número de vizinhos no mesmo estado
+ */
+function calculateHeatWeight(machine, densityBonus = 0) {
+  const STATUS_WEIGHT = { saudavel: 0.0, atencao: 0.4, 'alto-custo': 0.7, critico: 1.0 };
+  const baseW = STATUS_WEIGHT[machine.cls] ?? 0.0;
+  // Peso exponencial: faz crítico (1.0²=1.0) dominar sobre atenção (0.4²=0.16)
+  const expW  = Math.pow(baseW, 2);
+  return Math.min(expW + densityBonus, 1.0);
+}
+
+/**
+ * getFilteredMachinesForHeatmap(focoMode)
+ *
+ * FILTRO AGRESSIVO:
+ *   • Remove saudavel (sem risco real)
+ *   • Remove pct < 0.30 (limiar elevado — só o que importa)
+ *   • focoMode=true: mantém SOMENTE críticos
+ *
+ * DENSIDADE: conta máquinas por estado e aplica bônus proporcional.
+ *   1 máquina  → +0.00  (peso normal)
+ *   2 máquinas → +0.15
+ *   3+ máquinas → +0.30  (hotspot real)
+ *
+ * JITTER ampliado: seed * maior variação para evitar sobreposição.
+ */
+function getFilteredMachinesForHeatmap(focoMode = false) {
+  const statusF = document.getElementById('map-status-filter').value;
+  const estadoF = document.getElementById('map-estado-filter').value;
+  const q       = (document.getElementById('map-search').value || '').toLowerCase();
+
+  // Pré-calcula contagem de máquinas por estado (para bônus de cluster)
+  const countByState = {};
+  MACHINES.forEach(m => {
+    const relevante = focoMode ? m.cls === 'critico' : (m.cls !== 'saudavel' && m.pct >= 0.3);
+    if (relevante) {
+      const sig = getEstadoSigla(m.estado) || m.estado || '_';
+      countByState[sig] = (countByState[sig] || 0) + 1;
+    }
+  });
+
+  return MACHINES
+    .filter(m => {
+      // ── Filtro primário de ruído ──────────────────────────
+      if (focoMode) {
+        if (m.cls !== 'critico') return false;  // foco: só crítico
+      } else {
+        if (m.cls === 'saudavel') return false;  // remove saudáveis
+        if (m.pct < 0.30)        return false;  // limiar 30%
+      }
+      // ── Filtros dos controles do mapa ────────────────────
+      if (statusF && m.cls !== statusF)    return false;
+      if (estadoF && m.estado !== estadoF) return false;
+      if (q && !m.ativo.toLowerCase().includes(q) &&
+               !m.estado.toLowerCase().includes(q) &&
+               !m.unidade.toLowerCase().includes(q)) return false;
+      return true;
+    })
+    .map(m => {
+      const sig   = getEstadoSigla(m.estado) || m.estado || '_';
+      const cnt   = countByState[sig] || 1;
+      // Bônus de densidade: mais máquinas no mesmo estado = maior peso
+      const bonus = cnt === 1 ? 0 : cnt === 2 ? 0.15 : 0.30;
+      return { machine: m, weight: calculateHeatWeight(m, bonus) };
+    });
+}
+
+// ─── RENDER HEATMAP ───────────────────────────────────────────────────────────
+
+/**
+ * renderHeatmap(focoMode)
+ *
+ * MELHORIAS APLICADAS:
+ *   1. Filtro agressivo (pct ≥ 0.30, sem saudável)
+ *   2. Peso exponencial (critico² >> atenção²)
+ *   3. radius 25, blur 10 → precisão máxima, sem mancha
+ *   4. Gradiente forte sem preto (#00ff88 → #ff0000)
+ *   5. Densidade por estado multiplica peso (+15%/+30%)
+ *   6. focoMode: somente críticos
+ *   7. Slider multiplica peso final (intensidade)
+ *   8. Jitter ampliado via getMachineCoords
+ *   9. console.log com debug visual
+ */
+function renderHeatmap(focoMode = false) {
+  if (!mapInitialized || !mapInstance) return;
+
+  if (heatLayer) { mapInstance.removeLayer(heatLayer); heatLayer = null; }
+
+  // Intensidade do slider (1 = padrão, 2 = dobro)
+  const sliderEl    = document.getElementById('heat-intensity-slider');
+  const sliderVal   = sliderEl ? parseInt(sliderEl.value) : 45;
+  // Mapeia slider 20–80 para multiplicador 0.5–2.0
+  const intensidade = 0.5 + ((sliderVal - 20) / 60) * 1.5;
+
+  const items  = getFilteredMachinesForHeatmap(focoMode);
+  const points = [];
+
+  items.forEach(({ machine: m, weight }) => {
+    const coords = getMachineCoords(m);
+    if (!coords) return;
+    const pesoFinal = Math.min(weight * intensidade, 1.0);
+    points.push([coords[0], coords[1], pesoFinal]);
+  });
+
+  // ── DEBUG VISUAL ─────────────────────────────────────────────
+  if (points.length > 0) {
+    const pesos    = points.map(p => p[2]);
+    const mediaP   = (pesos.reduce((a, b) => a + b, 0) / pesos.length).toFixed(3);
+    const maxP     = Math.max(...pesos).toFixed(3);
+    const criticos = items.filter(i => i.machine.cls === 'critico').length;
+    console.log(
+      `%c[HEATMAP DEBUG]%c ${points.length} pontos | média peso: ${mediaP} | maior peso: ${maxP} | críticos: ${criticos} | foco: ${focoMode} | intensidade: ${intensidade.toFixed(2)}x`,
+      'color:#ff4444;font-weight:bold;', 'color:#ccc;'
+    );
+  }
+
+  // Atualiza badge contador
+  const critCount = items.filter(i => i.machine.cls === 'critico').length;
+  const badge = document.getElementById('heat-critical-count');
+  if (badge) badge.textContent = `🔴 ${critCount} crítica${critCount !== 1 ? 's' : ''}${focoMode ? ' (foco)' : ''}`;
+
+  if (points.length === 0) return;
+
+  heatLayer = L.heatLayer(points, {
+    radius:  25,            // ⚡ Reduzido: mais preciso, menos mancha
+    blur:    10,            // ⚡ Reduzido: bordas definidas
+    maxZoom: 10,
+    max:     1.0,
+    gradient: {             // 🌈 Gradiente forte — PROIBIDO preto ou escuro
+      0.2: '#00ff88',       // verde neon  — limiar mínimo visível
+      0.4: '#aaff00',       // verde-lima  — atenção moderada
+      0.6: '#ffff00',       // amarelo     — alto custo
+      0.8: '#ff8800',       // laranja     — grave
+      1.0: '#ff0000',       // vermelho    — crítico máximo
+    },
+  }).addTo(mapInstance);
+}
+
+// ─── TOGGLE MODE ──────────────────────────────────────────────────────────────
+
+/**
+ * toggleMapMode(mode)
+ *
+ * Modos:
+ *   'pins'   → apenas markers (comportamento original)
+ *   'heat'   → apenas heatmap filtrado (sem pins)
+ *   'hybrid' → heatmap + somente pins CRÍTICOS com popup
+ *              (modo principal para análise operacional rápida)
+ */
+function toggleMapMode(mode) {
+  currentMapMode = mode;
+
+  // Atualiza botões
+  document.querySelectorAll('.mode-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.mode === mode);
+  });
+
+  // Mostra/oculta heat-panel e pins-legend
+  const heatPanel  = document.getElementById('heat-panel');
+  const pinsLegend = document.getElementById('pins-legend');
+  const showHeat   = mode === 'heat' || mode === 'hybrid' || mode === 'foco';
+
+  if (heatPanel)  heatPanel.classList.toggle('visible', showHeat);
+  if (pinsLegend) pinsLegend.style.display = (showHeat || mode === 'regioes') ? 'none' : '';
+
+  // Limpa estado anterior
+  _clearAllLayers();
+
+  if (mode === 'pins') {
+    renderMap();
+  } else if (mode === 'heat') {
+    renderHeatmap(false);
+  } else if (mode === 'hybrid') {
+    renderHeatmap(false);
+    _renderCriticalPins();
+  } else if (mode === 'foco') {
+    renderHeatmap(true);
+    _renderCriticalPins();
+  } else if (mode === 'regioes') {
+    renderRegionMap();
+  }
+}
+
+/** Remove heatmap + todos os markers do mapa */
+function _clearAllLayers() {
+  if (heatLayer) { mapInstance.removeLayer(heatLayer); heatLayer = null; }
+  mapMarkers.forEach(mk => mk.remove());      mapMarkers = [];
+  criticalMarkers.forEach(mk => mk.remove()); criticalMarkers = [];
+  regionMarkers.forEach(mk => mk.remove());   regionMarkers = [];
+  // Esconde legenda e drill-down ao trocar de modo
+  const legend = document.getElementById('region-legend');
+  if (legend) legend.classList.remove('visible');
+  closeDrilldown();
+}
+
+/** Modo Híbrido/Foco: adiciona pins CRÍTICOS e ALTO-CUSTO sobre o heatmap */
+function _renderCriticalPins() {
+  const statusF = document.getElementById('map-status-filter').value;
+  const estadoF = document.getElementById('map-estado-filter').value;
+  const q       = (document.getElementById('map-search').value || '').toLowerCase();
+
+  const visible = MACHINES.filter(m => {
+    // Mostra críticos sempre; no modo híbrido também alto-custo
+    if (m.cls !== 'critico' && m.cls !== 'alto-custo') return false;
+    if (statusF && m.cls !== statusF)    return false;
+    if (estadoF && m.estado !== estadoF) return false;
+    if (q && !m.ativo.toLowerCase().includes(q) &&
+             !m.estado.toLowerCase().includes(q) &&
+             !m.unidade.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  visible.forEach(m => {
+    const coords = getMachineCoords(m);
+    if (!coords) return;
+    const popup = _buildPopup(m);
+    const marker = L.marker(coords, { icon: createMarkerIcon(m.cls) })
+      .addTo(mapInstance)
+      .bindPopup(popup, { maxWidth: 240 });
+    criticalMarkers.push(marker);
+  });
+}
+
+// ─── FILTROS UNIFICADOS ───────────────────────────────────────────────────────
+
+/** Chamado pelos selects — redireciona para o modo atual */
+function applyMapFilters() {
+  if (!mapInitialized) return;
+  _clearAllLayers();
+  if      (currentMapMode === 'pins')    renderMap();
+  else if (currentMapMode === 'heat')    renderHeatmap(false);
+  else if (currentMapMode === 'hybrid')  { renderHeatmap(false); _renderCriticalPins(); }
+  else if (currentMapMode === 'foco')    { renderHeatmap(true);  _renderCriticalPins(); }
+  else if (currentMapMode === 'regioes') renderRegionMap();
+}
+
+// ─── SLIDER DE INTENSIDADE ────────────────────────────────────────────────────
+
+function onIntensityChange(input) {
+  const v = parseInt(input.value);
+  // Atualiza fill visual do slider via CSS var
+  input.style.setProperty('--val', ((v - 20) / 60 * 100).toFixed(0) + '%');
+  // Rerenderiza heatmap com nova intensidade (o valor é lido dentro de renderHeatmap)
+  const focoMode = currentMapMode === 'foco';
+  if (currentMapMode === 'heat' || currentMapMode === 'hybrid' || currentMapMode === 'foco') {
+    if (heatLayer) { mapInstance.removeLayer(heatLayer); heatLayer = null; }
+    renderHeatmap(focoMode);
+  }
+}
+
+// ─── INIT MAP ─────────────────────────────────────────────────────────────────
+
+function initMap() {
+  if (mapInitialized) return;
+  mapInstance = L.map('map', {
+    center: [-15.78, -47.93],
+    zoom: 5,
+    zoomControl: true,
+  });
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap contributors',
+    maxZoom: 18,
+  }).addTo(mapInstance);
+  mapInitialized = true;
+}
+
+// ─── MARKER ICON ─────────────────────────────────────────────────────────────
+
+function createMarkerIcon(cls) {
+  const colors = { saudavel: '#22c55e', atencao: '#f59e0b', 'alto-custo': '#f97316', critico: '#ef4444' };
+  const color  = colors[cls] || '#22c55e';
+  // Anel pulsante extra nos críticos para chamar atenção no modo híbrido
+  const ring = cls === 'critico'
+    ? `<div style="position:absolute;inset:-5px;border-radius:50%;border:2px solid ${color};opacity:0.5;animation:pulse 1.6s infinite;"></div>`
+    : '';
+  return L.divIcon({
+    className: '',
+    html: `<style>@keyframes pulse{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.4);opacity:.1}}</style>
+      <div style="position:relative;width:24px;height:24px;">
+        ${ring}
+        <div style="
+          width:22px;height:22px;border-radius:50% 50% 50% 0;
+          background:${color};border:2px solid rgba(255,255,255,0.85);
+          transform:rotate(-45deg);box-shadow:0 3px 12px rgba(0,0,0,0.5);
+        "></div>
+      </div>`,
+    iconSize: [24, 24],
+    iconAnchor: [12, 24],
+    popupAnchor: [0, -26],
+  });
+}
+
+// ─── POPUP BUILDER ────────────────────────────────────────────────────────────
+
+function _buildPopup(m) {
+  const st      = STATUS_COLORS[m.cls];
+  const vidaStr = formatVidaUtil(m.vida, 'anos');
+  const subAqStr = m.totalSub > 0 ? fmt(m.totalSub) : '—';
+  return `
+    <div style="font-family:'DM Sans',sans-serif;min-width:190px;">
+      <div class="popup-ativo">Ativo ${m.ativo}</div>
+      <div class="popup-row" style="margin-top:4px;">${m.modelo || ''}</div>
+      <span class="popup-badge" style="background:${st.hex}22;color:${st.hex};border:1px solid ${st.hex}44;">${st.label}</span>
+      <div style="border-top:1px solid #2a2f3d;margin:8px 0;"></div>
+      <div class="popup-row">📍 <span>${m.unidade || '—'}</span></div>
+      <div class="popup-row">🗺 <span>${m.estado || '—'}</span></div>
+      <div class="popup-row">📊 Gasto: <span>${(m.pct * 100).toFixed(1)}%</span></div>
+      <div class="popup-row">💼 SubAq: <span>${subAqStr}</span></div>
+      <div class="popup-row">⏱ Vida: <span>${vidaStr.replace(/<[^>]+>/g,'')}</span></div>
+      <div class="popup-row">📞 Chamados/mês: <span>${m.chamados > 0 ? m.chamados : '—'}</span></div>
+    </div>`;
+}
+
+// ─── RENDER MAP (modo PINS — original mantido) ────────────────────────────────
+
+function renderMap() {
+  if (!mapInitialized || !mapInstance) return;
+
+  mapMarkers.forEach(mk => mk.remove());
+  mapMarkers = [];
+
+  const q       = (document.getElementById('map-search').value || '').toLowerCase();
+  const statusF = document.getElementById('map-status-filter').value;
+  const estadoF = document.getElementById('map-estado-filter').value;
+
+  const filtered = MACHINES.filter(m => {
+    if (statusF && m.cls !== statusF)   return false;
+    if (estadoF && m.estado !== estadoF) return false;
+    if (q && !m.ativo.toLowerCase().includes(q) &&
+             !m.estado.toLowerCase().includes(q) &&
+             !m.unidade.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  const bounds = [];
+  filtered.forEach(m => {
+    const coords = getMachineCoords(m);
+    if (!coords) return;
+    bounds.push(coords);
+    const marker = L.marker(coords, { icon: createMarkerIcon(m.cls) })
+      .addTo(mapInstance)
+      .bindPopup(_buildPopup(m), { maxWidth: 240 });
+    mapMarkers.push(marker);
+  });
+
+  if (bounds.length > 0) {
+    try { mapInstance.fitBounds(bounds, { padding: [40, 40], maxZoom: 10 }); } catch(e) {}
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// 🗺 MAPA DE REGIÕES CRÍTICAS
+// ═══════════════════════════════════════════════════════════════════════════════
+
+let regionMarkers = [];   // markers de região (um por estado)
+
+// ─── 1. AGRUPAMENTO POR ESTADO ────────────────────────────────────────────────
+
+/**
+ * groupByEstado(machines)
+ * Retorna um objeto { sigla: [machine, ...] } agrupado pela sigla do estado.
+ */
+function groupByEstado(machines) {
+  const groups = {};
+  machines.forEach(m => {
+    const sigla = getEstadoSigla(m.estado) || m.estado || 'XX';
+    if (!groups[sigla]) groups[sigla] = [];
+    groups[sigla].push(m);
+  });
+  return groups;
+}
+
+// ─── 2. SCORE DA REGIÃO ───────────────────────────────────────────────────────
+
+/**
+ * calculateRegionScore(machines[])
+ *
+ * soma_pesos:
+ *   critico    = +5 por máquina
+ *   alto-custo = +3 por máquina
+ *   atencao    = +1 por máquina
+ *   saudavel   =  0
+ *
+ * score_final = (soma_pesos × 0.7) + (media_pct × 100 × 0.3)
+ *
+ * Retorna { score, somaPesos, mediaPct, contadores }
+ */
+function calculateRegionScore(machines) {
+  const PESOS = { critico: 5, 'alto-custo': 3, atencao: 1, saudavel: 0 };
+  let somaPesos = 0;
+  let somaPct   = 0;
+  const cont    = { critico: 0, 'alto-custo': 0, atencao: 0, saudavel: 0 };
+
+  machines.forEach(m => {
+    somaPesos += PESOS[m.cls] ?? 0;
+    somaPct   += m.pct ?? 0;
+    if (cont[m.cls] !== undefined) cont[m.cls]++;
+  });
+
+  const mediaPct  = machines.length > 0 ? somaPct / machines.length : 0;
+  const score     = (somaPesos * 0.7) + (mediaPct * 100 * 0.3);
+
+  return { score: Math.round(score * 10) / 10, somaPesos, mediaPct, cont };
+}
+
+// ─── 3. CLASSIFICAÇÃO DA REGIÃO ───────────────────────────────────────────────
+
+/**
+ * getRegionClass(score)
+ * Retorna { cls, label, color, emoji }
+ */
+function getRegionClass(score) {
+  if (score >= 51) return { cls: 'critico',    label: 'Crítico',    color: '#ef4444', emoji: '🔴' };
+  if (score >= 26) return { cls: 'alto-risco',  label: 'Alto Risco', color: '#f97316', emoji: '🟠' };
+  if (score >= 11) return { cls: 'atencao',     label: 'Atenção',    color: '#f59e0b', emoji: '🟡' };
+  return               { cls: 'saudavel',    label: 'Saudável',   color: '#22c55e', emoji: '🟢' };
+}
+
+// ─── 4. ÍCONE DO MARCADOR DE REGIÃO ──────────────────────────────────────────
+
+/**
+ * createRegionIcon(regionCls, color, machineCount)
+ * Tamanho escala com a quantidade de máquinas (mínimo 36px, máximo 72px).
+ * Crítico tem anel pulsante.
+ */
+function createRegionIcon(regionCls, color, machineCount, sigla) {
+  // Tamanho: 36–72px proporcional à qtd de máquinas (cap em 20)
+  const size   = Math.round(36 + Math.min(machineCount, 20) / 20 * 36);
+  const fs     = Math.round(size * 0.32); // font-size da sigla
+
+  const pulse = regionCls === 'critico'
+    ? `<div style="position:absolute;inset:-6px;border-radius:50%;border:2.5px solid ${color};animation:rPulse 1.8s ease-in-out infinite;opacity:0.6;"></div>`
+    : '';
+  const glow = regionCls === 'critico' || regionCls === 'alto-risco'
+    ? `box-shadow:0 0 0 4px ${color}33, 0 4px 18px ${color}66;`
+    : `box-shadow:0 3px 12px rgba(0,0,0,0.55);`;
+
+  return L.divIcon({
+    className: '',
+    html: `
+      <style>
+        @keyframes rPulse{0%,100%{transform:scale(1);opacity:.6}50%{transform:scale(1.5);opacity:.1}}
+      </style>
+      <div style="position:relative;width:${size}px;height:${size}px;">
+        ${pulse}
+        <div style="
+          width:${size}px;height:${size}px;border-radius:50%;
+          background:${color};border:3px solid rgba(255,255,255,0.9);
+          display:flex;align-items:center;justify-content:center;
+          font-family:'Bebas Neue',sans-serif;font-size:${fs}px;
+          color:#fff;letter-spacing:0.5px;
+          text-shadow:0 1px 3px rgba(0,0,0,0.7);
+          ${glow}
+        ">${sigla}</div>
+      </div>`,
+    iconSize:    [size, size],
+    iconAnchor:  [size / 2, size / 2],
+    popupAnchor: [0, -(size / 2 + 6)],
+  });
+}
+
+// ─── 5. POPUP INTELIGENTE DA REGIÃO ──────────────────────────────────────────
+
+function _buildRegionPopup(sigla, machines, scoreData, regionInfo) {
+  const { score, mediaPct, cont } = scoreData;
+  const n = machines.length;
+
+  const statRow = (emoji, label, count, color) =>
+    count > 0
+      ? `<div style="display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px solid #2a2f3d;">
+           <span style="color:#6b7280;">${emoji} ${label}</span>
+           <span style="color:${color};font-weight:600;">${count}</span>
+         </div>`
+      : '';
+
+  return `
+    <div style="font-family:'DM Sans',sans-serif;min-width:210px;">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
+        <div style="
+          width:10px;height:10px;border-radius:50%;
+          background:${regionInfo.color};flex-shrink:0;
+          box-shadow:0 0 6px ${regionInfo.color};
+        "></div>
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:#fff;letter-spacing:1px;">${sigla}</span>
+        <span style="
+          font-size:0.65rem;font-weight:600;padding:2px 8px;border-radius:999px;
+          background:${regionInfo.color}22;color:${regionInfo.color};
+          border:1px solid ${regionInfo.color}44;text-transform:uppercase;
+        ">${regionInfo.label}</span>
+      </div>
+      <div style="background:#161920;border-radius:8px;padding:10px;margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <span style="font-size:0.72rem;color:#6b7280;text-transform:uppercase;letter-spacing:.5px;">Máquinas</span>
+          <span style="font-weight:700;color:#e8eaf0;">${n}</span>
+        </div>
+        ${statRow('🔴','Crítico',     cont['critico'],    '#ef4444')}
+        ${statRow('🟠','Alto Custo',  cont['alto-custo'], '#f97316')}
+        ${statRow('🟡','Atenção',     cont['atencao'],    '#f59e0b')}
+        ${statRow('🟢','Saudável',    cont['saudavel'],   '#22c55e')}
+      </div>
+      <div style="display:flex;gap:6px;margin-bottom:8px;">
+        <div style="flex:1;background:#161920;border-radius:8px;padding:8px;text-align:center;">
+          <div style="font-size:0.65rem;color:#6b7280;margin-bottom:2px;">MÉDIA GASTO</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:${regionInfo.color};">${(mediaPct * 100).toFixed(1)}%</div>
+        </div>
+        <div style="flex:1;background:#161920;border-radius:8px;padding:8px;text-align:center;">
+          <div style="font-size:0.65rem;color:#6b7280;margin-bottom:2px;">SCORE</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:${regionInfo.color};">${score}</div>
+        </div>
+      </div>
+      <button onclick="openDrilldown('${sigla}')" style="
+        width:100%;padding:7px;border-radius:8px;border:1px solid ${regionInfo.color}55;
+        background:${regionInfo.color}18;color:${regionInfo.color};
+        font-family:'DM Sans',sans-serif;font-size:0.8rem;font-weight:600;
+        cursor:pointer;transition:all .15s;
+      " onmouseover="this.style.background='${regionInfo.color}30'" onmouseout="this.style.background='${regionInfo.color}18'">
+        🔍 Ver ${n} máquina${n !== 1 ? 's' : ''} do estado
+      </button>
+    </div>`;
+}
+
+// ─── 6. DRILL-DOWN: lista de máquinas do estado ───────────────────────────────
+
+// Cache do agrupamento atual para drill-down
+let _currentGroups = {};
+
+function openDrilldown(sigla) {
+  const machines = _currentGroups[sigla];
+  if (!machines || machines.length === 0) return;
+
+  const scoreData  = calculateRegionScore(machines);
+  const regionInfo = getRegionClass(scoreData.score);
+  const { cont, mediaPct, score } = scoreData;
+
+  document.getElementById('dd-title').textContent    = `Estado: ${sigla}`;
+  document.getElementById('dd-subtitle').textContent = `${machines.length} máquina${machines.length !== 1 ? 's' : ''} · Score ${score} · ${regionInfo.label}`;
+
+  // Chips de contagem
+  const chipsHtml = [
+    cont.critico    > 0 ? `<span class="dd-stat-chip" style="background:#ef444422;color:#ef4444;border-color:#ef444444;">🔴 ${cont.critico} crít.</span>` : '',
+    cont['alto-custo'] > 0 ? `<span class="dd-stat-chip" style="background:#f9731622;color:#f97316;border-color:#f9731644;">🟠 ${cont['alto-custo']} alto</span>` : '',
+    cont.atencao    > 0 ? `<span class="dd-stat-chip" style="background:#f59e0b22;color:#f59e0b;border-color:#f59e0b44;">🟡 ${cont.atencao} aten.</span>` : '',
+    cont.saudavel   > 0 ? `<span class="dd-stat-chip" style="background:#22c55e22;color:#22c55e;border-color:#22c55e44;">🟢 ${cont.saudavel} saud.</span>` : '',
+  ].join('');
+  document.getElementById('dd-stats').innerHTML = chipsHtml;
+
+  // Ordena: crítico primeiro, depois por pct desc
+  const ORDER = { critico: 0, 'alto-custo': 1, atencao: 2, saudavel: 3 };
+  const sorted = [...machines].sort((a, b) =>
+    (ORDER[a.cls] ?? 4) - (ORDER[b.cls] ?? 4) || b.pct - a.pct
+  );
+
+  const COLORS = { critico: '#ef4444', 'alto-custo': '#f97316', atencao: '#f59e0b', saudavel: '#22c55e' };
+  const LABELS = { critico: 'Crítico', 'alto-custo': 'Alto Custo', atencao: 'Atenção', saudavel: 'Saudável' };
+
+  document.getElementById('dd-list').innerHTML = sorted.map(m => {
+    const c = COLORS[m.cls] || '#6b7280';
+    return `<div class="dd-machine-row" onclick="openModal('${m.ativo}')">
+      <div class="dd-machine-dot" style="background:${c};box-shadow:0 0 4px ${c}88;"></div>
+      <div class="dd-machine-id">Ativo ${m.ativo}</div>
+      <div class="dd-machine-pct">${(m.pct * 100).toFixed(1)}%</div>
+      <span class="dd-machine-badge" style="background:${c}22;color:${c};border:1px solid ${c}44;">${LABELS[m.cls]}</span>
+    </div>`;
+  }).join('');
+
+  document.getElementById('region-drilldown').classList.add('visible');
+
+  // Fecha popup do Leaflet se estiver aberto
+  if (mapInstance) mapInstance.closePopup();
+}
+
+function closeDrilldown() {
+  document.getElementById('region-drilldown').classList.remove('visible');
+}
+
+// ─── 7. RENDER REGION MAP ────────────────────────────────────────────────────
+
+/**
+ * renderRegionMap()
+ *
+ * Agrupa MACHINES por estado → calcula score → cria 1 marker por estado.
+ * Nenhum heatmap, nenhum pin individual.
+ */
+function renderRegionMap() {
+  if (!mapInitialized || !mapInstance) return;
+
+  // Limpa markers de região anteriores
+  regionMarkers.forEach(mk => mk.remove());
+  regionMarkers = [];
+
+  const statusF = document.getElementById('map-status-filter').value;
+  const estadoF = document.getElementById('map-estado-filter').value;
+  const q       = (document.getElementById('map-search').value || '').toLowerCase();
+
+  // Aplica filtros dos controles antes de agrupar
+  const filtered = MACHINES.filter(m => {
+    if (statusF && m.cls !== statusF)    return false;
+    if (estadoF && m.estado !== estadoF) return false;
+    if (q && !m.ativo.toLowerCase().includes(q) &&
+             !m.estado.toLowerCase().includes(q) &&
+             !m.unidade.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  _currentGroups = groupByEstado(filtered);
+
+  const bounds = [];
+
+  Object.entries(_currentGroups).forEach(([sigla, machines]) => {
+    // Centro do estado (sem jitter — marcador fica no centro exato)
+    const coords = ESTADO_COORDS[sigla];
+    if (!coords) return;
+
+    const scoreData  = calculateRegionScore(machines);
+    const regionInfo = getRegionClass(scoreData.score);
+
+    // Debug
+    console.log(
+      `%c[REGIÃO ${sigla}]%c score=${scoreData.score} | cls=${regionInfo.cls} | n=${machines.length} | mediaPct=${(scoreData.mediaPct*100).toFixed(1)}%`,
+      `color:${regionInfo.color};font-weight:bold;`, 'color:#aaa;'
+    );
+
+    const icon   = createRegionIcon(regionInfo.cls, regionInfo.color, machines.length, sigla);
+    const popup  = _buildRegionPopup(sigla, machines, scoreData, regionInfo);
+
+    const marker = L.marker(coords, { icon })
+      .addTo(mapInstance)
+      .bindPopup(popup, { maxWidth: 260, className: 'region-popup' });
+
+    // Clique: abre popup E dá zoom no estado
+    marker.on('click', () => {
+      mapInstance.flyTo(coords, 7, { duration: 0.8 });
+    });
+
+    regionMarkers.push(marker);
+    bounds.push(coords);
+  });
+
+  // Fit no Brasil completo (ou nos estados filtrados)
+  if (bounds.length > 0) {
+    try {
+      mapInstance.fitBounds(bounds, { padding: [50, 50], maxZoom: 8 });
+    } catch(e) {}
+  }
+
+  // Mostra legenda flutuante
+  const legend = document.getElementById('region-legend');
+  if (legend) legend.classList.add('visible');
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+
+// Init
+updateCounts();
+</script>
+</body>
+</html>
